@@ -1,0 +1,23 @@
+{
+"name": "bilal-tv-repairing",
+"version": "1.0.0",
+"description": "To Store the TV Repairing Website Code",
+"main": "index.js",
+"scripts": {
+"test": "echo \"Error: no test specified\" && exit 1"
+},
+"repository": {
+"type": "git",
+"url": "git+https://github.com/786riyaz/Bilal-TV-Repairing.git"
+},
+"keywords": [],
+"author": "",
+"license": "ISC",
+"bugs": {
+"url": "https://github.com/786riyaz/Bilal-TV-Repairing/issues"
+},
+"homepage": "https://github.com/786riyaz/Bilal-TV-Repairing#readme",
+"dependencies": {
+"ignore": "^7.0.17"
+}
+}
